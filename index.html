@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
+    <title>Echipa Comunității</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- HEADER -->
+        <div class="page-header">
+            <button class="header-btn close-btn">✕</button>
+            <h1 class="header-title">Echipa Comunității</h1>
+            <button class="header-btn action-btn">⬇️</button>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="container">
+            <!-- SECTION TITLE -->
+            <div class="section-header">
+                <h2>Prezentare Generală A Datelor Echipei</h2>
+            </div>
+
+            <!-- MAIN STATS CARD -->
+            <div class="main-card">
+                <div class="card-metrics">
+                    <div class="metric-box">
+                        <p class="metric-value">385</p>
+                        <p class="metric-label">Dimensiunea</p>
+                    </div>
+                    <div class="metric-box">
+                        <p class="metric-value">243627</p>
+                        <p class="metric-label">Suma</p>
+                    </div>
+                    <div class="metric-box">
+                        <p class="metric-value">118887</p>
+                        <p class="metric-label">Venituri</p>
+                    </div>
+                    <div class="metric-box">
+                        <p class="metric-value">89973</p>
+                        <p class="metric-label">Reîncărcare</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TIME PERIOD FILTERS - COMPACT -->
+            <div class="time-filters compact">
+                <button class="time-btn active" data-period="today">Today</button>
+                <button class="time-btn" data-period="7days">7D</button>
+                <button class="time-btn" data-period="30days">30D</button>
+                <button class="time-btn" data-period="60days">60D</button>
+            </div>
+
+            <!-- DYNAMIC STATS - COMPACT -->
+            <div class="dynamic-stats compact">
+                <div class="stat-card">
+                    <div class="stat-icon">👤</div>
+                    <div class="stat-content">
+                        <div class="stat-title">New Members</div>
+                        <div class="stat-value" id="newMembersValue">12</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-content">
+                        <div class="stat-title">Earnings</div>
+                        <div class="stat-value positive" id="earningsValue">+1,245</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MY TEAM SECTION -->
+            <div class="my-team-section">
+                <h3>Echipa Mea</h3>
+                
+                <!-- GENERATION 1 - PROFESSIONAL -->
+                <div class="generation-card professional">
+                    <div class="gen-header-prof">
+                        <div class="gen-title-prof">
+                            <h4>Generație 1</h4>
+                            <span class="gen-label">(Diretti)</span>
+                        </div>
+                        <div class="gen-badge">5 Membri</div>
+                    </div>
+                    <div class="gen-stats-prof">
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">Registrati:</span>
+                            <span class="stat-value-prof">5</span>
+                        </div>
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">Attivi:</span>
+                            <span class="stat-value-prof active">4 (80%)</span>
+                        </div>
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">% Guadagno Diretto:</span>
+                            <span class="stat-value-prof profit">15%</span>
+                        </div>
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">Guadagno Totale:</span>
+                            <span class="stat-value-prof earnings">+8,450.25</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GENERATION 2 - PROFESSIONAL -->
+                <div class="generation-card professional">
+                    <div class="gen-header-prof">
+                        <div class="gen-title-prof">
+                            <h4>Generație 2</h4>
+                            <span class="gen-label">(Indirecti)</span>
+                        </div>
+                        <div class="gen-badge">12 Membri</div>
+                    </div>
+                    <div class="gen-stats-prof">
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">Registrati:</span>
+                            <span class="stat-value-prof">12</span>
+                        </div>
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">Attivi:</span>
+                            <span class="stat-value-prof active">10 (83%)</span>
+                        </div>
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">% Guadagno Indiretto:</span>
+                            <span class="stat-value-prof profit">8%</span>
+                        </div>
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">Guadagno Totale:</span>
+                            <span class="stat-value-prof earnings">+12,340.75</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GENERATION 3 - PROFESSIONAL -->
+                <div class="generation-card professional">
+                    <div class="gen-header-prof">
+                        <div class="gen-title-prof">
+                            <h4>Generație 3</h4>
+                            <span class="gen-label">(Terzi)</span>
+                        </div>
+                        <div class="gen-badge">18 Membri</div>
+                    </div>
+                    <div class="gen-stats-prof">
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">Registrati:</span>
+                            <span class="stat-value-prof">18</span>
+                        </div>
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">Attivi:</span>
+                            <span class="stat-value-prof active">15 (83%)</span>
+                        </div>
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">% Guadagno Terzo:</span>
+                            <span class="stat-value-prof profit">3%</span>
+                        </div>
+                        <div class="stat-row-prof">
+                            <span class="stat-label-prof">Guadagno Totale:</span>
+                            <span class="stat-value-prof earnings">+5,620.50</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
